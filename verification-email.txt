@@ -1,0 +1,5 @@
+From: traveler@example.com
+To: dong@example.com
+Subject: Verification of traveler mail service
+
+This is a verification for traveler docker mail.
